@@ -1,0 +1,9 @@
+Python was created by Guido van Rossum and first released in 1991. It is an interpreted, high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation.
+
+Python 2 reached end of life in 2020 and Python 3 is the current standard. Popular Python frameworks include Django and Flask for web development. Python is widely used in data science, automation, and artificial intelligence.
+
+TensorFlow and PyTorch are the dominant libraries for deep learning in Python. The language has a large standard library and an active open-source community. Python is consistently ranked as one of the most popular programming languages worldwide.
+
+Guido van Rossum named the language after the British comedy group Monty Python. The Python Software Foundation manages the language's development. Many universities teach Python as a first programming language because of its readable syntax.
+
+Python supports multiple programming paradigms including procedural, object-oriented, and functional programming. Package management is handled through pip and conda. The PyPI repository hosts hundreds of thousands of third-party packages.
